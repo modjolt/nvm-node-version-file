@@ -22,7 +22,7 @@ In [nvm](https://github.com/nvm-sh/nvm) **v0.42.0**, a project with no `.nvmrc` 
 **2.** Paste:
 
 ```text
-Give me nvm-sh/nvm with this exact mod: https://github.com/modjolt/nvm-node-version-file/tree/52b338374738feb979712830581d9ce530a23afe/node-version-file and nothing else. Use ModJolt from its Claude Code plugin; if ModJolt is not installed, stop and ask me to run /plugin install modjolt --marketplace modjolt/modjolt first. Use a fresh copy of the nvm version the mod names. Show me what the mod changes and stop for my own approval before any third-party code runs. Then open the working app.
+Give me nvm-sh/nvm with this exact mod: https://github.com/modjolt/nvm-node-version-file/tree/52b338374738feb979712830581d9ce530a23afe/node-version-file and nothing else. Use ModJolt from its Claude Code plugin; if ModJolt is not installed, stop and ask me to run /plugin install modjolt --marketplace modjolt/modjolt first. Use a fresh copy of the nvm version the mod names. Before the import, run modjolt config install "" in that copy: nvm has nothing to install, and ModJolt 0.4.0-rc.6 would otherwise stop at npm install. Show me what the mod changes and stop for my own approval before any third-party code runs. Then open the working app.
 ```
 
 Nothing from the mod runs until you approve it in your own terminal. The link is pinned to commit `52b338374738feb979712830581d9ce530a23afe`.
