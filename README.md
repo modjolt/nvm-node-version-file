@@ -46,7 +46,7 @@ Checked in bash, zsh and dash on macOS: 130 assertions, and 188 runs without a `
 | macOS | Native. | 2026-12-16, on a Mac, with ModJolt 0.4.0-rc.6. Code: nvm v0.42.0, mod tree `52b338374738feb979712830581d9ce530a23afe`. Evidence: `node-version-file/images/demo.png` in that tree. Checks: `version-file-picked` and `stock-unchanged`. |
 | Linux | The app can run on Linux. | Not recorded. |
 
-No install or build step: nvm is plain shell.
+No Node.js requirement. No install or build step: nvm is plain shell.
 
 ## Licence
 
