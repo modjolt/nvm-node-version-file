@@ -1,0 +1,10 @@
+$ modjolt check node-version-file
+  ✓ version-file-picked  16s
+  ✓ stock-unchanged  41s
+✓ 2 green, 0 not  (ModJolt 0.4.0-rc.6, darwin-arm64, 2026-12-16)
+
+--- version-file-picked: bash "$MODJOLT_CHECKS/proof.sh"
+130 of 130 passed in: bash zsh dash
+
+--- stock-unchanged: bash "$MODJOLT_CHECKS/guard.sh"
+188 runs identical to stock

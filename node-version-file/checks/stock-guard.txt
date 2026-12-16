@@ -1,0 +1,950 @@
+### bash plain: nvm use
+No version provided and no .nvmrc file found
+Please see `nvm --help` or https://github.com/nvm-sh/nvm#nvmrc for more information.
+rc=127 none
+### bash plain: nvm use --silent
+Please see `nvm --help` or https://github.com/nvm-sh/nvm#nvmrc for more information.
+rc=127 none
+### bash plain: nvm which
+No version provided and no .nvmrc file found
+Usage: nvm which [current | <version>]
+  Provide a <version>, or run from a directory containing an .nvmrc file.
+  Run `nvm --help` for full help.
+rc=127 none
+### bash plain: nvm exec sh -c "node --version"
+No version provided and no .nvmrc file found
+WARNING: `nvm exec` was invoked without a version argument and without an .nvmrc file.
+  Falling back to the active node version; this will become an error in a future release.
+  Pass `current` explicitly (e.g. `nvm exec current ...`) to silence this warning.
+N/A: version "current" is not yet installed.
+
+You need to run `nvm install current` to install and use it.
+rc=1 none
+### bash plain: nvm run --version
+No version provided and no .nvmrc file found
+WARNING: `nvm run` was invoked without a version argument and without an .nvmrc file.
+  Falling back to the active node version; this will become an error in a future release.
+  Pass `current` explicitly (e.g. `nvm run current ...`) to silence this warning.
+N/A: version "none" is not yet installed.
+
+You need to run `nvm install` to install and use the node version specified in `.nvmrc`.
+rc=1 none
+### bash plain: nvm use 18
+Now using node v18.20.4
+rc=0 v18.20.4
+### bash plain: nvm current
+none
+rc=0 none
+### bash plain: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0 none
+### bash plain: nvm version
+none
+rc=0 none
+### bash plain: nvm use 99
+N/A: version "v99" is not yet installed.
+
+You need to run `nvm install 99` to install and use it.
+rc=3 none
+### bash plain: new terminal
+v18.20.4
+### bash nvmrc: nvm use
+Found '<T>/w/nvmrc/.nvmrc' with version <20.19.1>
+Now using node v20.19.1
+rc=0 v20.19.1
+### bash nvmrc: nvm use --silent
+rc=0 v20.19.1
+### bash nvmrc: nvm which
+Found '<T>/w/nvmrc/.nvmrc' with version <20.19.1>
+<T>/nvm/versions/node/v20.19.1/bin/node
+rc=0 none
+### bash nvmrc: nvm exec sh -c "node --version"
+Found '<T>/w/nvmrc/.nvmrc' with version <20.19.1>
+Running node v20.19.1
+v20.19.1
+rc=0 none
+### bash nvmrc: nvm run --version
+Found '<T>/w/nvmrc/.nvmrc' with version <20.19.1>
+Running node v20.19.1
+v20.19.1
+rc=0 none
+### bash nvmrc: nvm use 18
+Now using node v18.20.4
+rc=0 v18.20.4
+### bash nvmrc: nvm current
+none
+rc=0 none
+### bash nvmrc: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0 none
+### bash nvmrc: nvm version
+none
+rc=0 none
+### bash nvmrc: nvm use 99
+N/A: version "v99" is not yet installed.
+
+You need to run `nvm install 99` to install and use it.
+rc=3 none
+### bash nvmrc: new terminal
+v18.20.4
+### bash both: nvm use
+Found '<T>/w/both/.nvmrc' with version <20.19.1>
+Now using node v20.19.1
+rc=0 v20.19.1
+### bash both: nvm use --silent
+rc=0 v20.19.1
+### bash both: nvm which
+Found '<T>/w/both/.nvmrc' with version <20.19.1>
+<T>/nvm/versions/node/v20.19.1/bin/node
+rc=0 none
+### bash both: nvm exec sh -c "node --version"
+Found '<T>/w/both/.nvmrc' with version <20.19.1>
+Running node v20.19.1
+v20.19.1
+rc=0 none
+### bash both: nvm run --version
+Found '<T>/w/both/.nvmrc' with version <20.19.1>
+Running node v20.19.1
+v20.19.1
+rc=0 none
+### bash both: nvm use 18
+Now using node v18.20.4
+rc=0 v18.20.4
+### bash both: nvm current
+none
+rc=0 none
+### bash both: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0 none
+### bash both: nvm version
+none
+rc=0 none
+### bash both: nvm use 99
+N/A: version "v99" is not yet installed.
+
+You need to run `nvm install 99` to install and use it.
+rc=3 none
+### bash both: new terminal
+v18.20.4
+### bash up: nvm use
+Found '<T>/w/up/.nvmrc' with version <20>
+Now using node v20.19.1
+rc=0 v20.19.1
+### bash up: nvm use --silent
+rc=0 v20.19.1
+### bash up: nvm which
+Found '<T>/w/up/.nvmrc' with version <20>
+<T>/nvm/versions/node/v20.19.1/bin/node
+rc=0 none
+### bash up: nvm exec sh -c "node --version"
+Found '<T>/w/up/.nvmrc' with version <20>
+Running node v20.19.1
+v20.19.1
+rc=0 none
+### bash up: nvm run --version
+Found '<T>/w/up/.nvmrc' with version <20>
+Running node v20.19.1
+v20.19.1
+rc=0 none
+### bash up: nvm use 18
+Now using node v18.20.4
+rc=0 v18.20.4
+### bash up: nvm current
+none
+rc=0 none
+### bash up: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0 none
+### bash up: nvm version
+none
+rc=0 none
+### bash up: nvm use 99
+N/A: version "v99" is not yet installed.
+
+You need to run `nvm install 99` to install and use it.
+rc=3 none
+### bash up: new terminal
+v18.20.4
+### bash up/deep: nvm use
+Found '<T>/w/up/.nvmrc' with version <20>
+Now using node v20.19.1
+rc=0 v20.19.1
+### bash up/deep: nvm use --silent
+rc=0 v20.19.1
+### bash up/deep: nvm which
+Found '<T>/w/up/.nvmrc' with version <20>
+<T>/nvm/versions/node/v20.19.1/bin/node
+rc=0 none
+### bash up/deep: nvm exec sh -c "node --version"
+Found '<T>/w/up/.nvmrc' with version <20>
+Running node v20.19.1
+v20.19.1
+rc=0 none
+### bash up/deep: nvm run --version
+Found '<T>/w/up/.nvmrc' with version <20>
+Running node v20.19.1
+v20.19.1
+rc=0 none
+### bash up/deep: nvm use 18
+Now using node v18.20.4
+rc=0 v18.20.4
+### bash up/deep: nvm current
+none
+rc=0 none
+### bash up/deep: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0 none
+### bash up/deep: nvm version
+none
+rc=0 none
+### bash up/deep: nvm use 99
+N/A: version "v99" is not yet installed.
+
+You need to run `nvm install 99` to install and use it.
+rc=3 none
+### bash up/deep: new terminal
+v18.20.4
+### bash badrc: nvm use
+Found '<T>/w/badrc/.nvmrc' with version <a b c>
+N/A: version "a b c" is not yet installed.
+
+You need to run `nvm install` to install and use the node version specified in `.nvmrc`.
+rc=3 none
+### bash badrc: nvm use --silent
+rc=3 none
+### bash badrc: nvm which
+Found '<T>/w/badrc/.nvmrc' with version <a b c>
+N/A: version "a b c" is not yet installed.
+
+You need to run `nvm install a b c` to install and use it.
+rc=1 none
+### bash badrc: nvm exec sh -c "node --version"
+Found '<T>/w/badrc/.nvmrc' with version <a b c>
+N/A: version "a b c" is not yet installed.
+
+You need to run `nvm install a b c` to install and use it.
+rc=1 none
+### bash badrc: nvm run --version
+Found '<T>/w/badrc/.nvmrc' with version <a b c>
+N/A: version "a b c" is not yet installed.
+
+You need to run `nvm install` to install and use the node version specified in `.nvmrc`.
+rc=1 none
+### bash badrc: nvm use 18
+Now using node v18.20.4
+rc=0 v18.20.4
+### bash badrc: nvm current
+none
+rc=0 none
+### bash badrc: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0 none
+### bash badrc: nvm version
+none
+rc=0 none
+### bash badrc: nvm use 99
+N/A: version "v99" is not yet installed.
+
+You need to run `nvm install 99` to install and use it.
+rc=3 none
+### bash badrc: new terminal
+v18.20.4
+### bash emptyrc: nvm use
+invalid .nvmrc!
+all non-commented content (anything after # is a comment) must be either:
+  - a single bare nvm-recognized version-ish
+  - or, multiple distinct key-value pairs, each key/value separated by a single equals sign (=)
+
+additionally, a single bare nvm-recognized version-ish must be present (after stripping comments).
+
+non-commented content parsed:
+Please see `nvm --help` or https://github.com/nvm-sh/nvm#nvmrc for more information.
+rc=127 none
+### bash emptyrc: nvm use --silent
+Please see `nvm --help` or https://github.com/nvm-sh/nvm#nvmrc for more information.
+rc=127 none
+### bash emptyrc: nvm which
+invalid .nvmrc!
+all non-commented content (anything after # is a comment) must be either:
+  - a single bare nvm-recognized version-ish
+  - or, multiple distinct key-value pairs, each key/value separated by a single equals sign (=)
+
+additionally, a single bare nvm-recognized version-ish must be present (after stripping comments).
+
+non-commented content parsed:
+Usage: nvm which [current | <version>]
+  Provide a <version>, or run from a directory containing an .nvmrc file.
+  Run `nvm --help` for full help.
+rc=127 none
+### bash emptyrc: nvm exec sh -c "node --version"
+invalid .nvmrc!
+all non-commented content (anything after # is a comment) must be either:
+  - a single bare nvm-recognized version-ish
+  - or, multiple distinct key-value pairs, each key/value separated by a single equals sign (=)
+
+additionally, a single bare nvm-recognized version-ish must be present (after stripping comments).
+
+non-commented content parsed:
+WARNING: `nvm exec` was invoked without a version argument and without an .nvmrc file.
+  Falling back to the active node version; this will become an error in a future release.
+  Pass `current` explicitly (e.g. `nvm exec current ...`) to silence this warning.
+N/A: version "current" is not yet installed.
+
+You need to run `nvm install current` to install and use it.
+rc=1 none
+### bash emptyrc: nvm run --version
+invalid .nvmrc!
+all non-commented content (anything after # is a comment) must be either:
+  - a single bare nvm-recognized version-ish
+  - or, multiple distinct key-value pairs, each key/value separated by a single equals sign (=)
+
+additionally, a single bare nvm-recognized version-ish must be present (after stripping comments).
+
+non-commented content parsed:
+WARNING: `nvm run` was invoked without a version argument and without an .nvmrc file.
+  Falling back to the active node version; this will become an error in a future release.
+  Pass `current` explicitly (e.g. `nvm run current ...`) to silence this warning.
+N/A: version "none" is not yet installed.
+
+You need to run `nvm install` to install and use the node version specified in `.nvmrc`.
+rc=1 none
+### bash emptyrc: nvm use 18
+Now using node v18.20.4
+rc=0 v18.20.4
+### bash emptyrc: nvm current
+none
+rc=0 none
+### bash emptyrc: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0 none
+### bash emptyrc: nvm version
+none
+rc=0 none
+### bash emptyrc: nvm use 99
+N/A: version "v99" is not yet installed.
+
+You need to run `nvm install 99` to install and use it.
+rc=3 none
+### bash emptyrc: new terminal
+v18.20.4
+### bash pkg: nvm use
+No version provided and no .nvmrc file found
+Please see `nvm --help` or https://github.com/nvm-sh/nvm#nvmrc for more information.
+rc=127 none
+### bash pkg: nvm use --silent
+Please see `nvm --help` or https://github.com/nvm-sh/nvm#nvmrc for more information.
+rc=127 none
+### bash pkg: nvm which
+No version provided and no .nvmrc file found
+Usage: nvm which [current | <version>]
+  Provide a <version>, or run from a directory containing an .nvmrc file.
+  Run `nvm --help` for full help.
+rc=127 none
+### bash pkg: nvm exec sh -c "node --version"
+No version provided and no .nvmrc file found
+WARNING: `nvm exec` was invoked without a version argument and without an .nvmrc file.
+  Falling back to the active node version; this will become an error in a future release.
+  Pass `current` explicitly (e.g. `nvm exec current ...`) to silence this warning.
+N/A: version "current" is not yet installed.
+
+You need to run `nvm install current` to install and use it.
+rc=1 none
+### bash pkg: nvm run --version
+No version provided and no .nvmrc file found
+WARNING: `nvm run` was invoked without a version argument and without an .nvmrc file.
+  Falling back to the active node version; this will become an error in a future release.
+  Pass `current` explicitly (e.g. `nvm run current ...`) to silence this warning.
+N/A: version "none" is not yet installed.
+
+You need to run `nvm install` to install and use the node version specified in `.nvmrc`.
+rc=1 none
+### bash pkg: nvm use 18
+Now using node v18.20.4
+rc=0 v18.20.4
+### bash pkg: nvm current
+none
+rc=0 none
+### bash pkg: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0 none
+### bash pkg: nvm version
+none
+rc=0 none
+### bash pkg: nvm use 99
+N/A: version "v99" is not yet installed.
+
+You need to run `nvm install 99` to install and use it.
+rc=3 none
+### bash pkg: new terminal
+v18.20.4
+### bash named: nvm use 18
+Now using node v18.20.4
+rc=0
+### bash named: nvm which 20
+<T>/nvm/versions/node/v20.19.1/bin/node
+rc=0
+### bash named: nvm exec 18 sh -c "node --version"
+Running node v18.20.4
+v18.20.4
+rc=0
+### bash named: nvm run 20 --version
+Running node v20.19.1
+v20.19.1
+rc=0
+### bash named: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0
+### bash named: nvm alias --no-colors
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0
+### zsh plain: nvm use
+No version provided and no .nvmrc file found
+Please see `nvm --help` or https://github.com/nvm-sh/nvm#nvmrc for more information.
+rc=127 none
+### zsh plain: nvm use --silent
+Please see `nvm --help` or https://github.com/nvm-sh/nvm#nvmrc for more information.
+rc=127 none
+### zsh plain: nvm which
+No version provided and no .nvmrc file found
+Usage: nvm which [current | <version>]
+  Provide a <version>, or run from a directory containing an .nvmrc file.
+  Run `nvm --help` for full help.
+rc=127 none
+### zsh plain: nvm exec sh -c "node --version"
+No version provided and no .nvmrc file found
+WARNING: `nvm exec` was invoked without a version argument and without an .nvmrc file.
+  Falling back to the active node version; this will become an error in a future release.
+  Pass `current` explicitly (e.g. `nvm exec current ...`) to silence this warning.
+N/A: version "current" is not yet installed.
+
+You need to run `nvm install current` to install and use it.
+rc=1 none
+### zsh plain: nvm run --version
+No version provided and no .nvmrc file found
+WARNING: `nvm run` was invoked without a version argument and without an .nvmrc file.
+  Falling back to the active node version; this will become an error in a future release.
+  Pass `current` explicitly (e.g. `nvm run current ...`) to silence this warning.
+N/A: version "none" is not yet installed.
+
+You need to run `nvm install` to install and use the node version specified in `.nvmrc`.
+rc=1 none
+### zsh plain: nvm use 18
+Now using node v18.20.4
+rc=0 v18.20.4
+### zsh plain: nvm current
+none
+rc=0 none
+### zsh plain: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0 none
+### zsh plain: nvm version
+none
+rc=0 none
+### zsh plain: nvm use 99
+N/A: version "v99" is not yet installed.
+
+You need to run `nvm install 99` to install and use it.
+rc=3 none
+### zsh plain: new terminal
+v18.20.4
+### zsh nvmrc: nvm use
+Found '<T>/w/nvmrc/.nvmrc' with version <20.19.1>
+Now using node v20.19.1
+rc=0 v20.19.1
+### zsh nvmrc: nvm use --silent
+rc=0 v20.19.1
+### zsh nvmrc: nvm which
+Found '<T>/w/nvmrc/.nvmrc' with version <20.19.1>
+<T>/nvm/versions/node/v20.19.1/bin/node
+rc=0 none
+### zsh nvmrc: nvm exec sh -c "node --version"
+Found '<T>/w/nvmrc/.nvmrc' with version <20.19.1>
+Running node v20.19.1
+v20.19.1
+rc=0 none
+### zsh nvmrc: nvm run --version
+Found '<T>/w/nvmrc/.nvmrc' with version <20.19.1>
+Running node v20.19.1
+v20.19.1
+rc=0 none
+### zsh nvmrc: nvm use 18
+Now using node v18.20.4
+rc=0 v18.20.4
+### zsh nvmrc: nvm current
+none
+rc=0 none
+### zsh nvmrc: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0 none
+### zsh nvmrc: nvm version
+none
+rc=0 none
+### zsh nvmrc: nvm use 99
+N/A: version "v99" is not yet installed.
+
+You need to run `nvm install 99` to install and use it.
+rc=3 none
+### zsh nvmrc: new terminal
+v18.20.4
+### zsh both: nvm use
+Found '<T>/w/both/.nvmrc' with version <20.19.1>
+Now using node v20.19.1
+rc=0 v20.19.1
+### zsh both: nvm use --silent
+rc=0 v20.19.1
+### zsh both: nvm which
+Found '<T>/w/both/.nvmrc' with version <20.19.1>
+<T>/nvm/versions/node/v20.19.1/bin/node
+rc=0 none
+### zsh both: nvm exec sh -c "node --version"
+Found '<T>/w/both/.nvmrc' with version <20.19.1>
+Running node v20.19.1
+v20.19.1
+rc=0 none
+### zsh both: nvm run --version
+Found '<T>/w/both/.nvmrc' with version <20.19.1>
+Running node v20.19.1
+v20.19.1
+rc=0 none
+### zsh both: nvm use 18
+Now using node v18.20.4
+rc=0 v18.20.4
+### zsh both: nvm current
+none
+rc=0 none
+### zsh both: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0 none
+### zsh both: nvm version
+none
+rc=0 none
+### zsh both: nvm use 99
+N/A: version "v99" is not yet installed.
+
+You need to run `nvm install 99` to install and use it.
+rc=3 none
+### zsh both: new terminal
+v18.20.4
+### zsh up: nvm use
+Found '<T>/w/up/.nvmrc' with version <20>
+Now using node v20.19.1
+rc=0 v20.19.1
+### zsh up: nvm use --silent
+rc=0 v20.19.1
+### zsh up: nvm which
+Found '<T>/w/up/.nvmrc' with version <20>
+<T>/nvm/versions/node/v20.19.1/bin/node
+rc=0 none
+### zsh up: nvm exec sh -c "node --version"
+Found '<T>/w/up/.nvmrc' with version <20>
+Running node v20.19.1
+v20.19.1
+rc=0 none
+### zsh up: nvm run --version
+Found '<T>/w/up/.nvmrc' with version <20>
+Running node v20.19.1
+v20.19.1
+rc=0 none
+### zsh up: nvm use 18
+Now using node v18.20.4
+rc=0 v18.20.4
+### zsh up: nvm current
+none
+rc=0 none
+### zsh up: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0 none
+### zsh up: nvm version
+none
+rc=0 none
+### zsh up: nvm use 99
+N/A: version "v99" is not yet installed.
+
+You need to run `nvm install 99` to install and use it.
+rc=3 none
+### zsh up: new terminal
+v18.20.4
+### zsh up/deep: nvm use
+Found '<T>/w/up/.nvmrc' with version <20>
+Now using node v20.19.1
+rc=0 v20.19.1
+### zsh up/deep: nvm use --silent
+rc=0 v20.19.1
+### zsh up/deep: nvm which
+Found '<T>/w/up/.nvmrc' with version <20>
+<T>/nvm/versions/node/v20.19.1/bin/node
+rc=0 none
+### zsh up/deep: nvm exec sh -c "node --version"
+Found '<T>/w/up/.nvmrc' with version <20>
+Running node v20.19.1
+v20.19.1
+rc=0 none
+### zsh up/deep: nvm run --version
+Found '<T>/w/up/.nvmrc' with version <20>
+Running node v20.19.1
+v20.19.1
+rc=0 none
+### zsh up/deep: nvm use 18
+Now using node v18.20.4
+rc=0 v18.20.4
+### zsh up/deep: nvm current
+none
+rc=0 none
+### zsh up/deep: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0 none
+### zsh up/deep: nvm version
+none
+rc=0 none
+### zsh up/deep: nvm use 99
+N/A: version "v99" is not yet installed.
+
+You need to run `nvm install 99` to install and use it.
+rc=3 none
+### zsh up/deep: new terminal
+v18.20.4
+### zsh badrc: nvm use
+Found '<T>/w/badrc/.nvmrc' with version <a b c>
+N/A: version "a b c" is not yet installed.
+
+You need to run `nvm install` to install and use the node version specified in `.nvmrc`.
+rc=3 none
+### zsh badrc: nvm use --silent
+rc=3 none
+### zsh badrc: nvm which
+Found '<T>/w/badrc/.nvmrc' with version <a b c>
+N/A: version "a b c" is not yet installed.
+
+You need to run `nvm install a b c` to install and use it.
+rc=1 none
+### zsh badrc: nvm exec sh -c "node --version"
+Found '<T>/w/badrc/.nvmrc' with version <a b c>
+N/A: version "a b c" is not yet installed.
+
+You need to run `nvm install a b c` to install and use it.
+rc=1 none
+### zsh badrc: nvm run --version
+Found '<T>/w/badrc/.nvmrc' with version <a b c>
+N/A: version "a b c" is not yet installed.
+
+You need to run `nvm install` to install and use the node version specified in `.nvmrc`.
+rc=1 none
+### zsh badrc: nvm use 18
+Now using node v18.20.4
+rc=0 v18.20.4
+### zsh badrc: nvm current
+none
+rc=0 none
+### zsh badrc: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0 none
+### zsh badrc: nvm version
+none
+rc=0 none
+### zsh badrc: nvm use 99
+N/A: version "v99" is not yet installed.
+
+You need to run `nvm install 99` to install and use it.
+rc=3 none
+### zsh badrc: new terminal
+v18.20.4
+### zsh emptyrc: nvm use
+invalid .nvmrc!
+all non-commented content (anything after # is a comment) must be either:
+  - a single bare nvm-recognized version-ish
+  - or, multiple distinct key-value pairs, each key/value separated by a single equals sign (=)
+
+additionally, a single bare nvm-recognized version-ish must be present (after stripping comments).
+
+non-commented content parsed:
+Please see `nvm --help` or https://github.com/nvm-sh/nvm#nvmrc for more information.
+rc=127 none
+### zsh emptyrc: nvm use --silent
+Please see `nvm --help` or https://github.com/nvm-sh/nvm#nvmrc for more information.
+rc=127 none
+### zsh emptyrc: nvm which
+invalid .nvmrc!
+all non-commented content (anything after # is a comment) must be either:
+  - a single bare nvm-recognized version-ish
+  - or, multiple distinct key-value pairs, each key/value separated by a single equals sign (=)
+
+additionally, a single bare nvm-recognized version-ish must be present (after stripping comments).
+
+non-commented content parsed:
+Usage: nvm which [current | <version>]
+  Provide a <version>, or run from a directory containing an .nvmrc file.
+  Run `nvm --help` for full help.
+rc=127 none
+### zsh emptyrc: nvm exec sh -c "node --version"
+invalid .nvmrc!
+all non-commented content (anything after # is a comment) must be either:
+  - a single bare nvm-recognized version-ish
+  - or, multiple distinct key-value pairs, each key/value separated by a single equals sign (=)
+
+additionally, a single bare nvm-recognized version-ish must be present (after stripping comments).
+
+non-commented content parsed:
+WARNING: `nvm exec` was invoked without a version argument and without an .nvmrc file.
+  Falling back to the active node version; this will become an error in a future release.
+  Pass `current` explicitly (e.g. `nvm exec current ...`) to silence this warning.
+N/A: version "current" is not yet installed.
+
+You need to run `nvm install current` to install and use it.
+rc=1 none
+### zsh emptyrc: nvm run --version
+invalid .nvmrc!
+all non-commented content (anything after # is a comment) must be either:
+  - a single bare nvm-recognized version-ish
+  - or, multiple distinct key-value pairs, each key/value separated by a single equals sign (=)
+
+additionally, a single bare nvm-recognized version-ish must be present (after stripping comments).
+
+non-commented content parsed:
+WARNING: `nvm run` was invoked without a version argument and without an .nvmrc file.
+  Falling back to the active node version; this will become an error in a future release.
+  Pass `current` explicitly (e.g. `nvm run current ...`) to silence this warning.
+N/A: version "none" is not yet installed.
+
+You need to run `nvm install` to install and use the node version specified in `.nvmrc`.
+rc=1 none
+### zsh emptyrc: nvm use 18
+Now using node v18.20.4
+rc=0 v18.20.4
+### zsh emptyrc: nvm current
+none
+rc=0 none
+### zsh emptyrc: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0 none
+### zsh emptyrc: nvm version
+none
+rc=0 none
+### zsh emptyrc: nvm use 99
+N/A: version "v99" is not yet installed.
+
+You need to run `nvm install 99` to install and use it.
+rc=3 none
+### zsh emptyrc: new terminal
+v18.20.4
+### zsh pkg: nvm use
+No version provided and no .nvmrc file found
+Please see `nvm --help` or https://github.com/nvm-sh/nvm#nvmrc for more information.
+rc=127 none
+### zsh pkg: nvm use --silent
+Please see `nvm --help` or https://github.com/nvm-sh/nvm#nvmrc for more information.
+rc=127 none
+### zsh pkg: nvm which
+No version provided and no .nvmrc file found
+Usage: nvm which [current | <version>]
+  Provide a <version>, or run from a directory containing an .nvmrc file.
+  Run `nvm --help` for full help.
+rc=127 none
+### zsh pkg: nvm exec sh -c "node --version"
+No version provided and no .nvmrc file found
+WARNING: `nvm exec` was invoked without a version argument and without an .nvmrc file.
+  Falling back to the active node version; this will become an error in a future release.
+  Pass `current` explicitly (e.g. `nvm exec current ...`) to silence this warning.
+N/A: version "current" is not yet installed.
+
+You need to run `nvm install current` to install and use it.
+rc=1 none
+### zsh pkg: nvm run --version
+No version provided and no .nvmrc file found
+WARNING: `nvm run` was invoked without a version argument and without an .nvmrc file.
+  Falling back to the active node version; this will become an error in a future release.
+  Pass `current` explicitly (e.g. `nvm run current ...`) to silence this warning.
+N/A: version "none" is not yet installed.
+
+You need to run `nvm install` to install and use the node version specified in `.nvmrc`.
+rc=1 none
+### zsh pkg: nvm use 18
+Now using node v18.20.4
+rc=0 v18.20.4
+### zsh pkg: nvm current
+none
+rc=0 none
+### zsh pkg: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0 none
+### zsh pkg: nvm version
+none
+rc=0 none
+### zsh pkg: nvm use 99
+N/A: version "v99" is not yet installed.
+
+You need to run `nvm install 99` to install and use it.
+rc=3 none
+### zsh pkg: new terminal
+v18.20.4
+### zsh named: nvm use 18
+Now using node v18.20.4
+rc=0
+### zsh named: nvm which 20
+<T>/nvm/versions/node/v20.19.1/bin/node
+rc=0
+### zsh named: nvm exec 18 sh -c "node --version"
+Running node v18.20.4
+v18.20.4
+rc=0
+### zsh named: nvm run 20 --version
+Running node v20.19.1
+v20.19.1
+rc=0
+### zsh named: nvm ls --no-colors
+       v18.20.4 *
+       v20.19.1 *
+       v22.11.0 *
+       v22.12.0 *
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0
+### zsh named: nvm alias --no-colors
+default -> 18.20.4 (-> v18.20.4 *)
+iojs -> N/A (default)
+node -> stable (-> v22.12.0 *) (default)
+stable -> 22.12 (-> v22.12.0 *) (default)
+unstable -> N/A (default)
+rc=0

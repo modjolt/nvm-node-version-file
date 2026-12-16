@@ -1,0 +1,63 @@
+diff --git a/nvm.sh b/nvm.sh
+index e548ff44e7b63781d2b2bba810803c6650823ec1..c16c8eb52e2f68ab78ba42cd057f4866ed1e6dbb 100755
+--- a/nvm.sh
++++ b/nvm.sh
+@@ -1234,10 +1234,50 @@ nvm_process_nvmrc() {
+   nvm_process_nvmrc_content "${NVM_NVMRC_CONTENT}"
+ }
+ 
++# The nearest `.node-version`, the version file other Node version managers share
++nvm_find_node_version_file() {
++  local dir
++  dir="$(nvm_find_up '.node-version')"
++  if [ -e "${dir}/.node-version" ]; then
++    nvm_echo "${dir}/.node-version"
++  fi
++}
++
++# args: the path of a `.node-version` file
++# Only one plain version number is accepted, with or without a leading `v`: tools disagree on anything else.
++# The content is never shown in an error, since the file can be a symlink to any other file.
++nvm_process_node_version_file() {
++  local NVM_NODE_VERSION_BOM
++  NVM_NODE_VERSION_BOM="$(command printf '\357\273\277')"
++  local NVM_NODE_VERSION_CONTENT
++  NVM_NODE_VERSION_CONTENT="$(command head -c 64 "${1}" 2>/dev/null | command tr -d '\000' | command sed "1s/^${NVM_NODE_VERSION_BOM}//;s/^[[:space:]]*//;s/[[:space:]]*$//" | nvm_grep -v '^$')"
++  if [ "$(nvm_echo "${NVM_NODE_VERSION_CONTENT}" | command wc -l)" -eq 1 ] \
++    && nvm_echo "${NVM_NODE_VERSION_CONTENT}" | command grep -Eq '^v?[0-9]+([.][0-9]+){0,2}$'; then
++    nvm_echo "${NVM_NODE_VERSION_CONTENT}"
++    return 0
++  fi
++  if [ "${NVM_SILENT:-0}" -ne 1 ]; then
++    nvm_err "invalid .node-version! '${1}' must contain one version number, such as 22 or 22.11.0. For an alias such as lts/*, use an .nvmrc file."
++  fi
++  return 1
++}
++
+ nvm_rc_version() {
+   local NVM_NVMRC_PATH
+   NVM_NVMRC_PATH="$(nvm_find_nvmrc)"
+   if [ ! -e "${NVM_NVMRC_PATH}" ]; then
++    # no .nvmrc here or in any parent folder: fall back to .node-version
++    local NVM_NODE_VERSION_PATH
++    NVM_NODE_VERSION_PATH="$(nvm_find_node_version_file)"
++    if [ -n "${NVM_NODE_VERSION_PATH}" ]; then
++      local NVM_NODE_VERSION
++      NVM_NODE_VERSION="$(nvm_process_node_version_file "${NVM_NODE_VERSION_PATH}")" || return 1
++      if [ "${NVM_SILENT:-0}" -ne 1 ]; then
++        nvm_echo "Found '${NVM_NODE_VERSION_PATH}' with version <${NVM_NODE_VERSION}>"
++      fi
++      nvm_echo "${NVM_NODE_VERSION}" >&3
++      return 0
++    fi
+     if [ "${NVM_SILENT:-0}" -ne 1 ]; then
+       nvm_err "No version provided and no .nvmrc file found"
+     fi
+@@ -7739,6 +7779,7 @@ nvm() {
+         nvm_ensure_version_installed nvm_cache_dir nvm_ls_cached nvm_offline_version \
+         nvm_offline_cache_candidates nvm_is_offline_installable \
+         nvm_version_path nvm_alias_path nvm_version_dir \
++        nvm_find_node_version_file nvm_process_node_version_file \
+         nvm_find_nvmrc nvm_find_up nvm_find_project_dir nvm_tree_contains_path \
+         nvm_version_greater nvm_version_greater_than_or_equal_to \
+         nvm_print_npm_version nvm_install_latest_npm nvm_npm_global_modules nvm_reinstall_packages \

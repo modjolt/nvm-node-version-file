@@ -1,0 +1,17 @@
+{
+  "note": "Selected by the author for this page. A selection is not an approval: publishing needs the person's own approval of the exact plan, in their own terminal.",
+  "approved": [
+    {
+      "file": "evidence/transcript.txt",
+      "alt": "Terminal transcript: the checks of node-version-file passing",
+      "kind": "transcript",
+      "approved": true,
+      "size": 335,
+      "sha256": "20d5f80c3ea9410996e8d9ed3f93b924c897322f7fcc243719d9af45a80736a2",
+      "record": {
+        "content": "0d17dcc88bb2fbfccae33331da8382fff6b4851466fff46b7d7259c3e5fb5707",
+        "date": "2026-12-16"
+      }
+    }
+  ]
+}

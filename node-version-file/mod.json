@@ -1,0 +1,93 @@
+{
+  "apexMod": 2,
+  "minEngine": "0.1.0",
+  "madeWith": "0.4.0-rc.6",
+  "id": "node-version-file",
+  "title": "nvm use, install, run, exec and which pick the version from a .node-version…",
+  "author": "Amit Spitzer",
+  "app": "nvm-sh/nvm",
+  "upstream": "https://github.com/nvm-sh/nvm",
+  "base": {
+    "ref": "v0.42.0",
+    "sha": "2c3c81460220c3164d991cfcd68f130dc85e25e2"
+  },
+  "requires": [],
+  "checks": [
+    {
+      "name": "version-file-picked",
+      "run": "bash \"$MODJOLT_CHECKS/proof.sh\""
+    },
+    {
+      "name": "stock-unchanged",
+      "run": "bash \"$MODJOLT_CHECKS/guard.sh\""
+    }
+  ],
+  "files": [
+    "nvm.sh"
+  ],
+  "guards": [
+    "stock-unchanged"
+  ],
+  "evidence": {
+    "state": "verified",
+    "proven": [
+      "version-file-picked"
+    ],
+    "guards": [
+      "stock-unchanged"
+    ],
+    "on": {
+      "version": "v0.42.0",
+      "commit": "2c3c81460220c3164d991cfcd68f130dc85e25e2",
+      "os": "darwin-arm64",
+      "osVersion": "27.3",
+      "node": "22.22.1",
+      "date": "2026-12-16"
+    },
+    "record": {
+      "status": "verified",
+      "state": "verified",
+      "ref": "v0.42.0",
+      "commit": "2c3c81460220c3164d991cfcd68f130dc85e25e2",
+      "content": "0d17dcc88bb2fbfccae33331da8382fff6b4851466fff46b7d7259c3e5fb5707",
+      "refKind": "tag",
+      "env": {
+        "os": "darwin",
+        "arch": "arm64",
+        "where": "host",
+        "osVersion": "27.3"
+      },
+      "checks": [
+        {
+          "name": "version-file-picked",
+          "role": "proof",
+          "result": "pass"
+        },
+        {
+          "name": "stock-unchanged",
+          "role": "guard",
+          "result": "pass"
+        }
+      ],
+      "date": "2026-12-16",
+      "exact": true
+    }
+  },
+  "setup": {
+    "install": "true",
+    "test": "mkdir -p node_modules/.t/home && env -u NVM_DIR HOME=\"$PWD/node_modules/.t/home\" TMPDIR=\"$PWD/node_modules/.t\" TMPPREFIX=\"$PWD/node_modules/.t/zsh\" TERM=xterm bash node_modules/urchin/urchin -f -s bash test/fast",
+    "hints": [],
+    "run": ". {copy}/nvm.sh"
+  },
+  "hash": "0d17dcc88bb2fbfccae33331da8382fff6b4851466fff46b7d7259c3e5fb5707",
+  "listing": {
+    "description": "nvm use, install, run, exec and which pick the version from a .node-version…, for nvm-sh/nvm v0.42.0. Community mod by Amit Spitzer. Not reviewed by ModJolt. Runs on macOS. Linux not recorded.",
+    "topics": [
+      "vibe-modding",
+      "modjolt-mod",
+      "nvm-mod",
+      "nvm",
+      "javascript"
+    ]
+  }
+}
