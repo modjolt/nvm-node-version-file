@@ -11,6 +11,8 @@
 
 In [nvm](https://github.com/nvm-sh/nvm) **v0.42.0**, a project with no `.nvmrc` gets its Node.js version from `.node-version`, the file several other version managers read. `.nvmrc` always wins, so projects that have one work exactly as before. People have asked for it in [nvm#794](https://github.com/nvm-sh/nvm/issues/794) since 2015.
 
+**Asked for in** [nvm #794](https://github.com/nvm-sh/nvm/issues/794).
+
 ## Install
 
 **1.** Once, in Claude Code:
