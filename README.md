@@ -5,7 +5,7 @@
 
 **Official ModJolt mod.** Not endorsed by the nvm project.
 
-**Runs on macOS.** Linux is not recorded.
+**Runs on macOS.** Not tried on Linux yet.
 
 ![Terminal: with 20 in .node-version, nvm use switches to Node v20.20.2; once .nvmrc says 22 it wins; lts/* in .node-version is refused with a clear message](images/demo.png)
 
