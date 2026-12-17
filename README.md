@@ -5,8 +5,6 @@
 
 **Official ModJolt mod.** Not endorsed by the nvm project.
 
-**Runs on macOS.** Not tried on Linux yet.
-
 ![Terminal: with 20 in .node-version, nvm use switches to Node v20.20.2; once .nvmrc says 22 it wins; lts/* in .node-version is refused with a clear message](images/demo.png)
 
 In [nvm](https://github.com/nvm-sh/nvm) **v0.42.0**, a project with no `.nvmrc` gets its Node.js version from `.node-version`, the file several other version managers read. `.nvmrc` always wins, so projects that have one work exactly as before. People have asked for it in [nvm#794](https://github.com/nvm-sh/nvm/issues/794) since 2015.
@@ -14,6 +12,8 @@ In [nvm](https://github.com/nvm-sh/nvm) **v0.42.0**, a project with no `.nvmrc` 
 **Asked for in** [nvm #794](https://github.com/nvm-sh/nvm/issues/794).
 
 ## Install
+
+**Runs on macOS.** Not tried on Linux yet.
 
 **1.** Once, in Claude Code:
 
